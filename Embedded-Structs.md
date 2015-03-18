@@ -1,4 +1,4 @@
-An example of inserting and selecting an embedded structs: 
+An example of inserting and selecting an embedded struct: 
 
 ```go
 package main
